@@ -1,5 +1,5 @@
 from pyspark.sql import SparkSession
-from math import exp
+from math import log
 
 
 if __name__ == "__main__":
@@ -24,7 +24,8 @@ if __name__ == "__main__":
 
     # Превратите эту RDD в RDD пар, где ключ - это остаток от деления исходного числа на 100,
     # а значение - значение экспоненты
-    numbers_rdd = numbers_rdd.map(lambda x: (x % 100, exp(x % 100)))
+    # numbers_rdd = numbers_rdd.map(lambda x: (x % 100, exp(x % 100)))
+    numbers_rdd = numbers_rdd.map(lambda x: (x % 100, log(x)))
 
     # Сгруппируйте по ключу полученную RDD и посчитайте для каждого ключа количество элементов - значений,
     # у которых 1 цифра после запятой - это четное число.
