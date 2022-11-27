@@ -38,7 +38,6 @@ if __name__ == "__main__":
     for i in range(len(result)):
         if ((i + 1) % 10) == 0:
             print()
-        else:
-            print(result[i], end=' ', sep='')
+        print(result[i], end=' ', sep='')
 
     spark.stop()
