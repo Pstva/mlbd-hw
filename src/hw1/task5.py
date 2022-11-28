@@ -14,7 +14,8 @@ if __name__ == "__main__":
 
     rdd = sc.parallelize([-1, 1, 3, 2, 2, 150, 1, 2, 3, 2, 2, 1, 1, 1, -100, 2, 2, 3, 4, 1, 1, 3, 4])
     mean_value = rdd.mean()
-    rdd2 = rdd.filter(lambda x: abs(x - mean_value) <= 3).map(float)
+    std_value = rdd.stdev()
+    rdd2 = rdd.filter(lambda x: abs(x - mean_value) <= std_value).map(float)
     print(f'Данные после фильтрации: ', rdd2.collect())
     kstest = Statistics.kolmogorovSmirnovTest
     ksmodel = kstest(rdd2, "norm")
