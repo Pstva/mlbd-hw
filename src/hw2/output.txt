@@ -1,0 +1,33 @@
+22/12/07 01:28:13 WARN Utils: Your hostname, alyona-pestova resolves to a loopback address: 127.0.1.1; using 192.168.0.3 instead (on interface wlo1)
+22/12/07 01:28:13 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+22/12/07 01:28:14 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+
+--------------------------------------
+Decision Tree
+CV: avg train accuracies: [0.8862128898233049, 0.9809319826876033, 0.9993862652458637, 1.0, 0.895479923818745, 0.9881515813112176, 1.0, 1.0, 0.895479923818745, 0.9853517679654407, 1.0, 1.0]
+Test accuracy: 1.0
+{Param(parent='PolynomialExpansion_d576701f409c', name='degree', doc='the polynomial degree to expand (>= 1)'): 1, Param(parent='DecisionTreeClassifier_3de60d508313', name='maxDepth', doc='Maximum depth of the tree. (>= 0) E.g., depth 0 means 1 leaf node; depth 1 means 1 internal node + 2 leaf nodes. Must be in range [0, 30].'): 10}
+
+--------------------------------------
+Random Forest
+CV: avg train accuracies: [0.9376338499293144, 0.9260843340565895, 0.9461691594705132, 0.9469140268466761, 0.9875387869423239, 0.9844138074081213, 0.9835133823619291, 0.9869250521881877, 0.999378757144906, 0.9990751748741107, 0.9989205675766462, 0.9989205675766462, 1.0, 1.0, 1.0, 1.0, 0.9012163379279343, 0.9381483702294009, 0.895479923818745, 0.8959465593763745, 0.9833615887297009, 0.9800428322770003, 0.9799987190628361, 0.9821566385306398, 0.9993872031342758, 0.9989205675766462, 0.9990751748741107, 0.9990751748741107, 1.0, 1.0, 1.0, 1.0, 0.8643490648698499, 0.8856263812982546, 0.8957891384136737, 0.8945597906317465, 0.9695464529964634, 0.9690854497629675, 0.9707635957448812, 0.9700046400678928, 0.9986198014679175, 0.9989205675766462, 0.9989205675766462, 0.9989205675766462, 1.0, 1.0, 1.0, 1.0]
+Test accuracy: 1.0
+{Param(parent='PolynomialExpansion_d576701f409c', name='degree', doc='the polynomial degree to expand (>= 1)'): 1, Param(parent='RandomForestClassifier_58fa10036fbd', name='maxDepth', doc='Maximum depth of the tree. (>= 0) E.g., depth 0 means 1 leaf node; depth 1 means 1 internal node + 2 leaf nodes. Must be in range [0, 30].'): 10, Param(parent='RandomForestClassifier_58fa10036fbd', name='numTrees', doc='Number of trees to train (>= 1).'): 50}
+
+--------------------------------------
+Logistic Regression
+CV: avg train accuracies: [0.981690005469841, 0.9658124281501849, 0.9424482650620035, 0.9241523463485168, 0.8496941146526802, 0.9821519515854101, 0.9658227524132093, 0.9332197144534247, 0.5183495428809676, 0.5183495428809676, 0.9861614045723083, 0.9650572265236752, 0.914443084365636, 0.5183495428809676, 0.5183495428809676, 1.0, 0.9981512876366335, 0.9873719821018416, 0.9590801136102488, 0.937075505521762, 1.0, 0.9946141025314983, 0.9573841302706919, 0.5183495428809676, 0.5183495428809676, 1.0, 0.9915529368617743, 0.9288916604969852, 0.5183495428809676, 0.5183495428809676, 1.0, 0.9989261999007798, 0.9963091454858124, 0.9886050814374171, 0.9633959675268396, 1.0, 0.9955389276573875, 0.9630764286688863, 0.5183495428809676, 0.5183495428809676, 1.0, 0.9953843203599231, 0.9367400125734816, 0.5183495428809676, 0.5183495428809676]
+Test accuracy: 1.0
+{Param(parent='PolynomialExpansion_d576701f409c', name='degree', doc='the polynomial degree to expand (>= 1)'): 2, Param(parent='LogisticRegression_d956015446fc', name='elasticNetParam', doc='the ElasticNet mixing parameter, in range [0, 1]. For alpha = 0, the penalty is an L2 penalty. For alpha = 1, it is an L1 penalty.'): 0.0, Param(parent='LogisticRegression_d956015446fc', name='regParam', doc='regularization parameter (>= 0).'): 0.001}
+
+--------------------------------------
+Linear SVM
+CV: avg train accuracies: [0.99245523518796, 0.9773854162015171, 0.9539555634720328, 0.9222867370127498, 0.5183495428809676, 1.0, 0.999233536222054, 0.9952297130624587, 0.9747589804055985, 0.9360007625404686, 1.0, 1.0, 0.9987715926033153, 0.9941521589127595, 0.9756838030346572]
+Test accuracy: 1.0
+{Param(parent='PolynomialExpansion_d576701f409c', name='degree', doc='the polynomial degree to expand (>= 1)'): 2, Param(parent='LinearSVC_9b6629ed64d7', name='regParam', doc='regularization parameter (>= 0).'): 0.001}
+
+--------------------------------------
+Naive Bayes
+CV: avg train accuracies: [0.9256571147805722, 0.9320933626411622, 0.9465785463825486]
+Test accuracy: 0.952731737262124
+{Param(parent='PolynomialExpansion_d576701f409c', name='degree', doc='the polynomial degree to expand (>= 1)'): 3}
