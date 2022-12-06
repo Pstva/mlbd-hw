@@ -61,4 +61,4 @@ LogisticRegression, Naive Bayes, SVM, Decision Tree, Random Forest.
 python3 train.py > output.txt
 ```
 
-соответственно, полный аутпут скрипта лежит [тут](src/hw/output.txt)
+соответственно, полный аутпут скрипта лежит [тут](src/hw2/output.txt)
