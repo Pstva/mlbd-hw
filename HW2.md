@@ -46,13 +46,13 @@ LogisticRegression, Naive Bayes, SVM, Decision Tree, Random Forest.
 
 (degree - степень полинома)
 
-| **Model**               | **Best params**                           | **Test accuracy** |
-|-------------------------|-------------------------------------------|-------------------|
+| **Model**               | **Best params**                            | **Test accuracy** |
+|-------------------------|--------------------------------------------|-------------------|
 | **Logistic Regression** | degree=2,elasticNetParam=0, regParam=0.001 | 1                 |
-| **Naive Bayes**         | degree=3                                  | 0.95                |
-| **SVM**                 | degree=2,regParam=0.01                    | 1                 |
-| **Decision Tree**       | degree=1,maxDepth=10                      | 1                 |
-| **Random Forest**       | degree=1,maxDepth=10, numTrees=50         | 1                 |
+| **Naive Bayes**         | degree=3                                   | 0.95                |
+| **SVM**                 | degree=2,regParam=0.001                    | 1                 |
+| **Decision Tree**       | degree=1,maxDepth=10                       | 1                 |
+| **Random Forest**       | degree=1,maxDepth=10, numTrees=50          | 1                 |
 
 
 запускала скрит так:
